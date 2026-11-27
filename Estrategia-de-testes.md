@@ -30,9 +30,9 @@ Não há alteração de regra de negócio. A implementação analisada contém s
 
 ## Técnicas
 
-- **PE:** dados válidos/inválidos, credenciais, disponibilidade, campos obrigatórios, CEP e acesso sem sessão.
-- **AVL:** vizinhança dos limites de nome e senha; quantidades 1, 2, 19, 20 e tentativa 21; transição VIP 29999, 30000 e 30001. API complementa limites que o maxlength da UI impede digitar.
-- **TD:** quatro combinações VIP × pagamento, com subtotal, desconto, frete e total explícitos.
+- **Partição de Equivalência:** dados válidos/inválidos, credenciais, disponibilidade, campos obrigatórios, CEP e acesso sem sessão.
+- **Analise de Valor Limite:** vizinhança dos limites de nome e senha; quantidades 1, 2, 19, 20 e tentativa 21; transição VIP 29999, 30000 e 30001. API complementa limites que o maxlength da UI impede digitar.
+- **Tabela de Decisão:** quatro combinações VIP × pagamento, com subtotal, desconto, frete e total explícitos.
 - **CRUD:** exclusivamente carrinho: adicionar, ler, substituir quantidade e remover. Não há exclusão de conta, atualização de perfil nem cadastro público de produto.
 - **VADER:** métodos e idempotência (V), autenticação e isolamento (A), entrada e regras (D), respostas de erro (E), duração de respostas após aquecimento (R). Tags e IDs aparecem nos títulos.
 
