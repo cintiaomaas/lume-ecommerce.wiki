@@ -15,6 +15,7 @@
 
 - [Massa de dados](https://github.com/cintiaomaas/lume-ecommerce/wiki/Massa-de-dados)
 - [Instalação e execução](https://github.com/cintiaomaas/lume-ecommerce/wiki/Instalacao-e-execucao)
+- [Integração contínua](https://github.com/cintiaomaas/lume-ecommerce/wiki/Integracao-continua)
 - [Boas práticas](https://github.com/cintiaomaas/lume-ecommerce/wiki/Boas-praticas)
 
 **Resultados e evolução**

@@ -1,11 +1,10 @@
 # Roadmap
 
-As propostas abaixo são evoluções futuras, não funcionalidades já entregues. O estado atual possui runner local, matriz, relatório Markdown e resultados JSON/JSONL; não há workflow GitHub Actions em `.github/workflows` na revisão analisada.
+As propostas abaixo são evoluções futuras. Além do runner local, matriz, relatório Markdown e resultados JSON/JSONL, o projeto agora possui [integração contínua](Integracao-continua) configurada para push, pull request e acionamento manual, com jobs de API/UI e artefatos. A configuração não equivale a evidência de aprovação remota.
 
 | Prioridade | Evolução proposta | Benefício | Critério sugerido de conclusão |
 |---|---|---|---|
 | P0 | Corrigir resposta tardia após logout | Consistência da sessão visual | UI-LOG-007 aprovado sem ocultar a regressão |
-| P1 | GitHub Actions em push/PR | Feedback reprodutível e rastreabilidade por commit | Job instala dependências, roda suíte e preserva falhas/artefatos |
 | P1 | Relatórios automatizados publicáveis | Facilitar diagnóstico e histórico | Resumo por camada/ID, sem tokens ou dados sensíveis |
 | P1 | Validar execução em Chrome | Reduzir dependência do Electron e ampliar evidência | Suíte executada, diferenças registradas |
 | P1 | Sessão expirada durante UI e rate limit de cadastro | Ampliar cenários ainda não exercitados diretamente | Novos IDs e expectativas derivadas de regras |

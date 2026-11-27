@@ -27,6 +27,8 @@ São **208 testes implementados: 47 UI e 161 API**, em 13 specs. As duas execuç
 
 ## Navegação
 
+A automação também possui [integração contínua com GitHub Actions](https://github.com/cintiaomaas/lume-ecommerce/wiki/Integracao-continua): jobs independentes de API e UI em Chrome/Linux, com preservação de evidências. Essa configuração é documentada na revisão `26e49b3`; os resultados históricos acima permanecem referentes às execuções locais.
+
 - [Tecnologias](https://github.com/cintiaomaas/lume-ecommerce/wiki/Tecnologias)
 - [Estratégia de testes](https://github.com/cintiaomaas/lume-ecommerce/wiki/Estrategia-de-testes)
 - [Arquitetura da automação](https://github.com/cintiaomaas/lume-ecommerce/wiki/Arquitetura-da-automacao)
@@ -35,6 +37,7 @@ São **208 testes implementados: 47 UI e 161 API**, em 13 specs. As duas execuç
 - [Matriz de cobertura](https://github.com/cintiaomaas/lume-ecommerce/wiki/Matriz-de-cobertura)
 - [Massa de dados](https://github.com/cintiaomaas/lume-ecommerce/wiki/Massa-de-dados)
 - [Instalação e execução](https://github.com/cintiaomaas/lume-ecommerce/wiki/Instalacao-e-execucao)
+- [Integração contínua](https://github.com/cintiaomaas/lume-ecommerce/wiki/Integracao-continua)
 - [Boas práticas](https://github.com/cintiaomaas/lume-ecommerce/wiki/Boas-praticas)
 - [Resultados dos testes](https://github.com/cintiaomaas/lume-ecommerce/wiki/Resultados-dos-testes)
 - [Roadmap](https://github.com/cintiaomaas/lume-ecommerce/wiki/Roadmap)

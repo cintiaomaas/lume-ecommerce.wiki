@@ -1,5 +1,7 @@
 # Instalação e execução
 
+Para execução no GitHub Actions, consulte [Integração contínua](Integracao-continua): gatilhos, jobs de API/UI, ambiente Chrome/Linux e consulta dos artefatos.
+
 ## Pré-requisitos
 
 Git, npm e Node.js >=22.12.0 em versão principal suportada pelo Cypress, conforme [README.md](https://github.com/cintiaomaas/lume-ecommerce/blob/8f9e27f7054b857f3708ca74eb115e295de44685/README.md). O histórico foi executado com Node 24.16.0. Há acesso à internet necessário para instalar dependências, Cypress e o primeiro download do MongoDB. Não é necessário instalar MongoDB ou Docker. A automação depende de portas locais livres (5173 e 3000 por padrão).
